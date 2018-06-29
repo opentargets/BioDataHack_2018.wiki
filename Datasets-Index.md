@@ -10,7 +10,7 @@
 
 * [Drug information](https://github.com/opentargets/BioDataHack_2018/wiki/Drug-Information)
 
-* [Disease and Target Similarity information](https://github.com/opentargets/BioDataHack_2018/wiki/Similarity)
+* [Disease and Target similarity measurements](https://github.com/opentargets/BioDataHack_2018/wiki/Similarity)
 
-* [Interaction data](https://github.com/opentargets/BioDataHack_2018/wiki/Interactions)
+* [Interaction and Post translational modifications](https://github.com/opentargets/BioDataHack_2018/wiki/Interactions-and-Post-translational-modifications)
 
