@@ -29,7 +29,7 @@ Some existing examples of repurposed drugs can be found below which could be use
 
 Insert table from Holly here
 
-
-On this page, you will find links to the documentation and examples, specifically:
+# Data and Documentation
+From this page, you will find links to the documentation and examples, specifically:
 
 * A complete [description of the datasets](https://github.com/opentargets/BioDataHack_2018/wiki/datasets) that you will use during the hackathon sessions.
