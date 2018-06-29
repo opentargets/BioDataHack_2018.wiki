@@ -9,19 +9,18 @@
 ## ChEMBL Drug Evidence
 Open Targets gets evidence from ChEMBL that connects drugs to protein targets and to disease indications based on clinical trials data.
 
-These are the column and field names for the tsv and JSON files:
+The tsv and JSON files both have 399,301 lines and the column/field names are:
 
 | Column name         | Description |
 | --------------------|-------------|
-| id |  |
-| disease.id |  |
-| disease.efo_info.label |   |
-| drug.molecule_name |  |
-| drug.molecule_type |  |
-| drug.id |  |
-| evidence.drug2clinic.max_phase_for_disease.numeric_index |  |
-| evidence.target2drug.action_type|  |
-| evidence.target2drug.mechanism_of_action |  |
+| disease.id | EFO ID for the disease |
+| disease.efo_info.label | Disease name |
+| drug.molecule_name | Drug name |
+| drug.molecule_type | Drug type |
+| drug.id | ChEMBL ID for drug |
+| evidence.drug2clinic.max_phase_for_disease.numeric_index | Maximum clinical trial phase for this drug-disease combination |
+| evidence.target2drug.action_type| Drug action |
+| evidence.target2drug.mechanism_of_action | Drug mechanism of action |
 | target.id | Ensembl gene ID |
 | target.gene_info.symbol | Gene symbol |
 
