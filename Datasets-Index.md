@@ -1,8 +1,13 @@
 # Work In Progress: Some of the information might be incorrect.
 
-## Index of files 
+## Index of datasets 
 
-* Open Targets gene-disease associations per datatype: [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
+* [Open Targets gene-disease associations](https://github.com/opentargets/BioDataHack_2018/wiki/Gene-Disease-Associations)
+
+* [Open Targets gene-disease associations per datatype](
+
+
+: [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
 * Open Targets gene-disease associations per datasource:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasources_with_expression.csv)
 * Gene information: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 * GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
