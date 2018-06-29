@@ -1,6 +1,20 @@
 ## Index of files
 
+* Disease information (EFO): [disease_data.json](https://storage.googleapis.com/open-targets-biodatahack2018/version1/disease_data.json) or [disease_data.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/disease_data.tsv)
+
 * Disease tissue location (EFO to Uberon): [disease_uberon_location.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/disease_uberon_location.csv)
+
+## Disease information (EFO)
+
+Open Targets represent rare and common diseases, phenotypes, measurements using the Experimental Factor Ontology (EFO).
+The following files contains basic information about the diseases (label, subclass relationships and associated phenotypes from HPO).
+
+| Column name         | Description |
+| --------------------|-------------|
+| disease_id | disease identifier |
+| disease_label | preferred name for the disease |
+| path_to_root | parent-child relationship defining the classification. There can be several paths |
+| phenotypes | list of phenotypes associated to the disease when available |
 
 ## Disease tissue location (EFO to Uberon)
 
