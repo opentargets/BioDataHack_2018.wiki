@@ -7,8 +7,16 @@
 * Repurposed Drugs: [TBD.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/TBD.csv)
 
 ## ChEMBL Drug Evidence
+Open Targets gets evidence from ChEMBL that connects drugs to protein targets and to disease indications based on clinical trials.
 
 ## Drug Adverse Events
+Drug adverse events are available from the openFDA website for 1812 of the 2403 drugs in the Open Targets Platform. This data is provided in tab-separated and JSON format. The columns in the tsv file are:
 
-
+| Column name         | Description |
+| --------------------|-------------|
+| Drug name | Compound name from ChEMBL  |
+| Drug ChEMBL ID | ChEMBL ID of the drug |
+| Adverse event | Name of the adverse event from FAERS/openFDA  |
+| Adverse event count | Number of times the adverse event has been reported for this drug |
+ 
 ## Repurposed Drugs
