@@ -6,7 +6,9 @@
 
 * [Gene information](https://github.com/opentargets/BioDataHack_2018/wiki/Gene-Information)
 
-* Disease tissue location (EFO to Uberon): [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
+* [Disease information](https://github.com/opentargets/BioDataHack_2018/wiki/Disease-Information)
+
+
 * Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
 * Similar targets (based on diseases in common)
 	
