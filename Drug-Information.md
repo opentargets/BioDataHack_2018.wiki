@@ -61,3 +61,18 @@ The JSON file contains 1812 lines, one for each drug. This is the structure of t
 
 
 ## Repurposed Drugs
+
+Small dataset of curated repurposed drugs from the publications listed on the Wiki homepage.
+
+| Column name         | Description |
+| --------------------|-------------|
+| drug_name | drug name |
+| MOA | mode of action (if known) |
+| trade_name | commercial name of the drug |
+| original_indication | original drug indication |
+| originator | originator (company name) |
+| repurposed_indication | repurposed drug indication |
+| new_name | new drug name (if known) |
+| repurposed_innovator | if known |
+| comments | from publication or Orphan disease |
+
