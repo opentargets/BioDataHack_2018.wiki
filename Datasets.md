@@ -206,7 +206,6 @@ For instance, if you look at the [Asthma disease profile page](http://www.target
 
 For instance, clicking on "Chronic Obstructive Pulmonary Disease" will display a list of shared targets.
 
-![Shared targets between Asthma and Chronic Obstructive Pulmonary Disease]
-(https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma_vs_copd.GIF)
+![Shared targets between Asthma and Chronic Obstructive Pulmonary Disease](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma_vs_copd.GIF)
 
 The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) is a dump of this information. 
