@@ -1,8 +1,8 @@
 ## Index of files
 
-* ChEMBL Drug Evidence: [TBD.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/TBD.csv)
+* ChEMBL Drug Evidence: [evs_chembl.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/evs_chembl.tsv) & [evs_chembl.json](https://storage.googleapis.com/open-targets-biodatahack2018/version1/evs_chembl.json)
 
-* Drug Adverse Events: [drugAdverseEvents.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drugAdverseEvents.tsv) or [drugAdverseEvents.json](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drugAdverseEvents.json)
+* Drug Adverse Events: [drug_adverse_events.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_adverse_events.tsv) or [drug_adverse_events.json](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_adverse_events.json)
 
 * Repurposed Drugs: [TBD.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/TBD.csv)
 
