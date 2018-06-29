@@ -1,6 +1,6 @@
 ## Index of files
 
-* Gene information: [gene_info.csv](hhttps://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_info.csv)
+* Gene information: [gene_info.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_info.csv)
 * GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
 ## Gene information 
