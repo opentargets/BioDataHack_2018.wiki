@@ -209,3 +209,81 @@ For instance, clicking on "Chronic Obstructive Pulmonary Disease" will display a
 ![Shared targets between Asthma and Chronic Obstructive Pulmonary Disease](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma_vs_copd.GIF)
 
 The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) is a dump of this information. 
+
+```json
+{
+  "sort": [
+    "relation-shared-target#DOID_0050890-EFO_0000584"
+  ],
+  "_type": "relation-shared-target",
+  "_routing": "DOID_0050890",
+  "_source": {
+    "shared_targets": [
+      "ENSG00000164400"
+    ],
+    "object": {
+      "id": "EFO_0000584",
+      "links": {
+        "targets_count": 18
+      },
+      "label": "infectious meningitis"
+    },
+    "scores": {
+      "overlap": 0.22265818869331525
+    },
+    "counts": {
+      "shared_count": 1,
+      "union_count": 20
+    },
+    "id": "DOID_0050890-EFO_0000584",
+    "subject": {
+      "id": "DOID_0050890",
+      "links": {
+        "targets_count": 3
+      },
+      "label": "synucleinopathy"
+    }
+  },
+  "_score": null,
+  "_index": "18.06_relation-data",
+  "_id": "DOID_0050890-EFO_0000584"
+}
+{
+  "sort": [
+    "relation-shared-target#DOID_0050890-EFO_0003030"
+  ],
+  "_type": "relation-shared-target",
+  "_routing": "DOID_0050890",
+  "_source": {
+    "shared_targets": [
+      "ENSG00000164400"
+    ],
+    "object": {
+      "id": "EFO_0003030",
+      "links": {
+        "targets_count": 7
+      },
+      "label": "abscess"
+    },
+    "scores": {
+      "overlap": 0.33106914536924065
+    },
+    "counts": {
+      "shared_count": 1,
+      "union_count": 9
+    },
+    "id": "DOID_0050890-EFO_0003030",
+    "subject": {
+      "id": "DOID_0050890",
+      "links": {
+        "targets_count": 3
+      },
+      "label": "synucleinopathy"
+    }
+  },
+  "_score": null,
+  "_index": "18.06_relation-data",
+  "_id": "DOID_0050890-EFO_0003030"
+}
+```
+
