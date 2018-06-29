@@ -10,6 +10,7 @@
 Open Targets gets evidence from ChEMBL that connects drugs to protein targets and to disease indications based on clinical trials data.
 
 These are the column and field names for the tsv and JSON files:
+
 | Column name         | Description |
 | --------------------|-------------|
 | id |  |
