@@ -7,7 +7,7 @@
 * Gene information: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
 * GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 * Disease tissue location (EFO to Uberon): [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
-* Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz)
+* Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
 	
 ## Open Targets gene-disease associations per datatype 
 
@@ -200,6 +200,15 @@ corresponds to
 You can use the anatomical location feature in your drug repurposing prediction method. 
 
 ## Open Targets similar diseases (based on targets in common)
+
+Filename: json format [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz)
+
+Number of records: **557,122**
+
+Filename: tsv format [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
+
+Number of rows x columns: **557,122 rows x 10 columns**
+
 Open Targets introduced the concept of similarity on diseases based on the number of shared targets.
 For instance, if you look at the [Asthma disease profile page](http://www.targetvalidation.org/disease/EFO_0000270), the section "similar diseases (based on targets in common)" displays similar diseases sharing the same target. 
 ![Similar diseases for Asthma](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma.GIF)
@@ -208,7 +217,7 @@ For instance, clicking on "Chronic Obstructive Pulmonary Disease" will display a
 
 ![Shared targets between Asthma and Chronic Obstructive Pulmonary Disease](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma_vs_copd.GIF)
 
-The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) is a dump of this information. 
+The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) is a dump of this information and 2 examples of similar diseases are given below: 
 
 ```json
 {
