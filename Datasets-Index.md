@@ -1,5 +1,3 @@
-# Work In Progress: Some of the information might be incorrect.
-
 ## Index of datasets 
 
 * [Open Targets gene-disease associations](https://github.com/opentargets/BioDataHack_2018/wiki/Gene-Disease-Associations)
