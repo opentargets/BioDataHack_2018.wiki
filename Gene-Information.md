@@ -1,11 +1,11 @@
 ## Index of files
 
-* Gene information: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
+* Gene information: [gene_info.csv](hhttps://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_info.csv)
 * GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
 ## Gene information 
 
-Filename: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
+Filename: [gene_info.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_info.csv)
 
 All the gene features you might need to build your prediction model are stored in this file. 
 It contains the symbol, identifiers (gene locus and protein), type (e.g. protein-coding or not), cellular location, protein class) of the genes as well as their Gene Ontology annotations.
