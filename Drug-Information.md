@@ -64,6 +64,8 @@ The JSON file contains 1812 lines, one for each drug. This is the structure of t
 
 Small dataset of curated repurposed drugs from the publications listed on the Wiki homepage.
 
+Number of rows x columns: **66 rows x 9 columns**
+
 | Column name         | Description |
 | --------------------|-------------|
 | drug_name | drug name |
