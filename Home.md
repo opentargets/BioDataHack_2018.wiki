@@ -33,4 +33,4 @@ Further information on approaches to repurposing can be found in the following p
 
 Some existing examples of repurposed drugs can be found below which could be useful positive controls for your approach.
 
-# **Insert table from Holly here**
+[drug_repurposing_curated.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_repurposing_curated.tsv)
