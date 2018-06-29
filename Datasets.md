@@ -8,6 +8,7 @@
 * GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
 * Disease tissue location (EFO to Uberon): [disease_uberon_location.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/disease_uberon_location.csv)
 * Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
+* Similar targets (based on diseases in common)
 	
 ## Open Targets gene-disease associations per datatype 
 
@@ -295,4 +296,24 @@ The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open
   "_id": "DOID_0050890-EFO_0003030"
 }
 ```
+## Similar targets (based on diseases in common)
 
+Files in json format:
+* [relation-shared-disease-0.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.json.gz)
+* [relation-shared-disease-1.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-1.json.gz)
+* [relation-shared-disease-2.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-2.json.gz)
+* [relation-shared-disease-3.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-3.json.gz)
+* [relation-shared-disease-4.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-4.json.gz)
+* [relation-shared-disease-5.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-5.json.gz)
+* [relation-shared-disease-6.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-6.json.gz)
+* [relation-shared-disease-7.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-7.json.gz)
+
+Files in tsv format:
+* [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.tsv.gz)
+* [relation-shared-disease-1.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-1.tsv.gz)
+* [relation-shared-disease-2.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-2.tsv.gz)
+* [relation-shared-disease-3.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-3.tsv.gz)
+* [relation-shared-disease-4.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-4.tsv.gz)
+* [relation-shared-disease-5.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-5.tsv.gz)
+* [relation-shared-disease-6.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-6.tsv.gz)
+* [relation-shared-disease-7.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-7.tsv.gz)
