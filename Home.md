@@ -14,7 +14,7 @@ We provide data on target and disease relationships including target - disease e
 # Data and Documentation
 From this page, you will find links to the documentation and examples, specifically:
 
-* A complete [description of the datasets](https://github.com/opentargets/BioDataHack_2018/wiki/datasets) that you will use during the hackathon sessions.
+* A complete [description of the datasets](https://github.com/opentargets/BioDataHack_2018/wiki/Datasets-Index) that you will use during the hackathon sessions.
 
 # Further Information
 Further information on approaches to repurposing can be found in the following publications and resources:
