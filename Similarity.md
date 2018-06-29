@@ -100,6 +100,13 @@ The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open
   "_id": "DOID_0050890-EFO_0003030"
 }
 ```
+
+The data in [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz) contains the following columns: 
+
+```
+"id", "object.id", "object.label", "object.links.targets_count", "subject.id", "subject.label", "subject.links.targets_count", "scores.overlap", "shared_targets", "counts.shared_count", "counts.union_count"
+```
+
 ## Similar targets (based on diseases in common)
 Similarity on targets is based on the number of shared diseases. For instance, if you look at the [NOD2 gene profile page](http://www.targetvalidation.org/target/ENSG00000167207), the section "similar targets (based on diseases in common)" displays similar targets sharing the same disease. 
 
@@ -124,5 +131,12 @@ Files in tsv format:
 * [relation-shared-disease-5.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-5.tsv.gz)
 * [relation-shared-disease-6.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-6.tsv.gz)
 * [relation-shared-disease-7.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-7.tsv.gz)
+
+The data in [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.tsv.gz) contains the following columns: 
+
+```
+"id", "object.id", "object.label", "object.links.diseases_count", "subject.id", "subject.label", "subject.links.diseases_count", "scores.overlap", "shared_diseases", "counts.shared_count", "counts.union_count"
+```
+
 
 
