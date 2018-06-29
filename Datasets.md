@@ -2,6 +2,7 @@
 
 ## Index of files 
 
+* Open Targets similar diseases (based on targets in common) [https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz]
 * Open Targets gene-disease associations per datatype: [gene_disease_associations_datatypes_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datatypes_with_expression.csv)
 * Open Targets gene-disease associations per datasource:  [gene_disease_associations_datasources_with_expression.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_associations_datasources_with_expression.csv)
 * Gene information: [gene_info_qtq.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
