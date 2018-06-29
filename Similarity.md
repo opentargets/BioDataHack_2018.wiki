@@ -101,6 +101,9 @@ The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open
 }
 ```
 ## Similar targets (based on diseases in common)
+Similarity on targets is based on the number of shared diseases. For instance, if you look at the [NOD2 gene profile page](http://www.targetvalidation.org/target/ENSG00000167207), the section "similar targets (based on diseases in common)" displays similar targets sharing the same disease. 
+
+![Targets similar to NOD2](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_targets_NOD2.png)
 
 Files in json format:
 * [relation-shared-disease-0.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.json.gz)
