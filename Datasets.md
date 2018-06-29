@@ -201,5 +201,5 @@ You can use the anatomical location feature in your drug repurposing prediction 
 
 ## Open Targets similar diseases (based on targets in common)
 
-
+![Similar diseases for Asthma](https://github.com/opentargets/BioDataHack_2018/raw/master/resources/bh_ot_similar_diseases_asthma.GIF)
 
