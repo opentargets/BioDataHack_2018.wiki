@@ -33,10 +33,10 @@ Filename: [omnipath_ptms.tsv.gz](https://storage.googleapis.com/open-targets-bio
 
 | Column name         | Description |
 | --------------------|-------------| 
-| enzyme | source protein |
-| substrate | target protein |
-| residue_type | is the interaction directed |
-| residue_offset | stimulating effect of the interaction |
+| enzyme | enzyme in the enzyme-substrate interaction |
+| substrate | substrate in the enzyme-substrate interaction |
+| residue_type | type of modified residue |
+| residue_offset | position of modified residue |
 | modification | type of PTM, e.g. phosphorylation, acetylation, methylation, etc. |
 | sources | database sources for the described PTM |
 | references | bibliographic references |
