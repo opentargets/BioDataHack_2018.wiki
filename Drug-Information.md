@@ -4,7 +4,7 @@
 
 * Drug Adverse Events: [drug_adverse_events.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_adverse_events.tsv.gz) or [drug_adverse_events.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_adverse_events.json.gz)
 
-* Repurposed Drugs: [TBD.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/TBD.csv)
+* Repurposed Drugs: [drug_repurposing_curated.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/drug_repurposing_curated.tsv)
 
 ## ChEMBL Drug Evidence
 Open Targets gets evidence from ChEMBL that connects drugs to protein targets and to disease indications based on clinical trials data.
