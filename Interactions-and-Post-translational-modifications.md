@@ -1,8 +1,33 @@
 ## Index of files
 
+* Intact Interactions: [intact-micluster-human.txt](https://storage.googleapis.com/open-targets-biodatahack2018/version1/intact-micluster-human.txt)
+
 * OmniPath Interactions: [omnipath_interactions.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/omnipath_interactions.tsv.gz)
 
 * OmniPath PTMs: [omnipath_ptms.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/omnipath_ptms.tsv.gz)
+
+## Intact Interactions
+[intact-micluster-human.txt](https://storage.googleapis.com/open-targets-biodatahack2018/version1/intact-micluster-human.txt)
+
+Full monthly report of characterised interactions from the Intact database, filtered on human protein interactions. There is one line per interacting pair with all the evidence collapsed in a single record.
+
+| Column name         | Description |
+| --------------------|-------------| 
+| ID(s) interactor A | Intact ID |
+| ID(s) interactor B | Intact ID |
+| Alt. ID(s) interactor A | UniProt ID |
+| Alt. ID(s) interactor B | UniProt ID |
+| Alias(es) interactor A | Aliases |
+| Alias(es) interactor B | Aliases |
+| Interaction detection method(s) | ditto |
+| Publication 1st author(s) | ditto |
+| Publication Identifier(s) | ditto |
+| Taxid interactor A | NCBI taxonomy ID of first interactor |
+| Taxid interactor B | NCBI taxonomy ID of second interactor |
+| Interaction type(s) | collapsed interaction types e.g. "direct interaction", "association", "Phage display" |
+| Source database(s) | e.g. Intact, MINT |
+| Interaction identifier(s) | Intact (with several records) |
+| Confidence value(s) | Confidence value derived from Intact scoring system that weights the amount of evidence reported in the literature for a given protein pair. Take a cut-off around 0.6 for highly characterized interactions |
 
 ## OmniPath Interactions
 [OmniPath](http://www.omnipathdb.org/) is a comprehensive collection of literature curated human signaling pathways. 
