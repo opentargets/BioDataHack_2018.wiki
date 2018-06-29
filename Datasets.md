@@ -198,3 +198,8 @@ corresponds to
 * Juvenile Polyp (EFO_1000310) located in the intestine
 
 You can use the anatomical location feature in your drug repurposing prediction method. 
+
+## Open Targets similar diseases (based on targets in common)
+
+
+
