@@ -1,7 +1,7 @@
 ## Index of files
 
 * Gene information: [gene_info.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_info.csv)
-* GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
+* GTEx gene expression and disease relevance: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
 ## Gene information 
 
@@ -34,7 +34,7 @@ It contains the symbol, identifiers (gene locus and protein), type (e.g. protein
 
 ## GTEx gene expression and disease relevance
 
-Filename: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_disease_gtex_tissue_expression.csv.gz)
+Filename: [gene_disease_gtex_tissue_expression.csv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_disease_gtex_tissue_expression.csv.gz)
 
 This compressed file contains the relation between 2 important pieces of information to build the prediction model:
 *  A) The relevant tissue for a disease from a systematic mining of the scientific literature (see [this scientific report by Vinod Kumar and colleagues at GSK](https://www.nature.com/articles/srep36205))
