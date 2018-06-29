@@ -11,6 +11,12 @@ The aim of this hackathon task is to explore using publicly available data to id
 
 We provide data on target and disease relationships including target - disease evidence, the disease ontology we use ([Experimental Factor Ontology](https://www.ebi.ac.uk/efo/)), similar diseases and similar targets from the [Open Targets Platform](http://targetvalidation.org). We also provide information on approved drugs and drugs in clinical trials with their indications, and networks of relationships between targets based on protein - protein interactions which could be used as a proxy for mechanistic connections.  
 
+# Data and Documentation
+From this page, you will find links to the documentation and examples, specifically:
+
+* A complete [description of the datasets](https://github.com/opentargets/BioDataHack_2018/wiki/datasets) that you will use during the hackathon sessions.
+
+# Further Information
 Further information on approaches to repurposing can be found in the following publications and resources:
 
 * https://www.nature.com/articles/nrd1468.pdf
@@ -28,8 +34,3 @@ Further information on approaches to repurposing can be found in the following p
 Some existing examples of repurposed drugs can be found below which could be useful positive controls for your approach.
 
 Insert table from Holly here
-
-# Data and Documentation
-From this page, you will find links to the documentation and examples, specifically:
-
-* A complete [description of the datasets](https://github.com/opentargets/BioDataHack_2018/wiki/datasets) that you will use during the hackathon sessions.
