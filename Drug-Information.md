@@ -19,8 +19,8 @@ Drug adverse events are available from the openFDA website for 1812 of the 2403 
 | Adverse event | Name of the adverse event from FAERS/openFDA  |
 | Adverse event count | Number of times the adverse event has been reported for this drug |
  
-The JSON file contains 1812 lines, one for each drug. This is the structure of the JSON:
-{
+The JSON file contains 1812 lines, one for each drug. This is the structure of the JSON lines:
+`{
   "drug_name": "VINCRISTINE",
   "drug_id": "CHEMBL90555",
   "adverse_events": [
@@ -36,7 +36,7 @@ The JSON file contains 1812 lines, one for each drug. This is the structure of t
       "term": "PYREXIA",
       "count": 2238
     }
-}
+}`
 
 
 ## Repurposed Drugs
