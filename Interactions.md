@@ -28,7 +28,6 @@ Filename: [omnipath_interactions.tsv.gz](https://storage.googleapis.com/open-tar
 Post-translational modifications (PTMs) modulate protein function and contribute to the functional diversity of the proteome. PTMs of proteins are tracked as disease markers. PTMs can be used as molecular targets for developing target-specific therapies. Their characterisation is thus important in early drug development.
 
 Protein phosphorylation is one example of a post-translational modification of proteins whereby a phosphate group is covalently attached to either a serine, threonine or tyrosine residue.
-Characterization of post-translational modifications
 
 Filename: [omnipath_ptms.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/omnipath_ptms.tsv.gz)
 
