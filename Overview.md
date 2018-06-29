@@ -23,4 +23,6 @@ Further information on approaches to repurposing can be found in the following p
 * http://apps.chiragjpgroup.org/repoDB/
 * http://drug-repurposing.nationwidechildrens.org/search
 
+Some existing examples of repurposed drugs can be found below which could be useful positive controls for your approach.
 
+Insert table from Holly here
