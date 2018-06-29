@@ -10,7 +10,7 @@
 Open Targets gets evidence from ChEMBL that connects drugs to protein targets and to disease indications based on clinical trials.
 
 ## Drug Adverse Events
-Drug adverse events are available from the openFDA website for 1812 of the 2403 drugs in the Open Targets Platform. This data is provided in tab-separated and JSON format. The columns in the tsv file are:
+Drug adverse events are available from the openFDA website for 1812 of the 2403 drugs in the Open Targets Platform. This data is provided in tab-separated and JSON format. The files contain up to 100 most frequent adverse events for each drug. The tsv file contains 145,132 rows and the columns in the tsv file are:
 
 | Column name         | Description |
 | --------------------|-------------|
@@ -19,4 +19,6 @@ Drug adverse events are available from the openFDA website for 1812 of the 2403 
 | Adverse event | Name of the adverse event from FAERS/openFDA  |
 | Adverse event count | Number of times the adverse event has been reported for this drug |
  
+The JSON file contains 1812 lines, one for each drug. This is the structure of the JSON 
+
 ## Repurposed Drugs
