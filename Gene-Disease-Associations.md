@@ -33,6 +33,7 @@ This file is a dump of the Open Targets database summarising all the gene-diseas
 | gene2phenotype| Gene2Phenotype genetic score |
 | reactome| Reactome affected pathways score |
 | slapenrich| SlapEnrich cancer affected pathways score |
+| progeny | PROGENy signaling pathways score |
 | phenodigm| Phenodigm (Animal model) score |
 | cancer_gene_census| Cancer Gene Census score |
 | eva_somatic| EVA (ClinVar) somatic mutations score |
@@ -43,12 +44,6 @@ This file is a dump of the Open Targets database summarising all the gene-diseas
 
 ```shell
 head -10 gene_disease_associations.csv
-key,ensembl_gene_id,symbol,disease_id,disease_label,therapeutic_area,is_direct,overall_score,genetic_association,somatic_mutation,known_drug,rna_expression,affected_pathway,animal_model,literature,expression_atlas,uniprot,gwas_catalog,phewas_catalog,eva,uniprot_literature,genomics_england,gene2phenotype,reactome,slapenrich,progeny,phenodigm,cancer_gene_census,eva_somatic,uniprot_somatic,intogen,chembl,europepmc
-ENSG00000065485-Orphanet_3389,ENSG00000065485,PDIA5,Orphanet_3389,Tuberculosis,infectious disease,True,5.7590800000000004e-05,0.0,0.0,0.0,5.7590800000000004e-05,0.0,0.0,0.0,5.7590800000000004e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-ENSG00000145431-HP_0001392,ENSG00000145431,PDGFC,HP_0001392,Abnormality of the liver,phenotype,False,0.03802784199546485,0.0,0.0,0.0,0.0,0.0,0.0,0.03802784199546485,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.03802784199546485
-ENSG00000113231-EFO_0000546,ENSG00000113231,PDE8B,EFO_0000546,injury,other disease,True,0.2,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0
-ENSG00000163114-Orphanet_98497,ENSG00000163114,PDHA2,Orphanet_98497,Genetic peripheral neuropathy,genetic disorder,False,0.03431711111111112,0.0,0.0,0.0,0.0,0.0,0.0,0.03431711111111112,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.03431711111111112
-(ve_ot) opentargets01-ml:data otvisitor$ head -10 matrix_for_awk.csv 
 key,ensembl_gene_id,symbol,disease_id,disease_label,therapeutic_area,is_direct,overall_score,genetic_association,somatic_mutation,known_drug,rna_expression,affected_pathway,animal_model,literature,expression_atlas,uniprot,gwas_catalog,phewas_catalog,eva,uniprot_literature,genomics_england,gene2phenotype,reactome,slapenrich,progeny,phenodigm,cancer_gene_census,eva_somatic,uniprot_somatic,intogen,chembl,europepmc
 ENSG00000065485-Orphanet_3389,ENSG00000065485,PDIA5,Orphanet_3389,Tuberculosis,infectious disease,True,5.7590800000000004e-05,0.0,0.0,0.0,5.7590800000000004e-05,0.0,0.0,0.0,5.7590800000000004e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 ENSG00000145431-HP_0001392,ENSG00000145431,PDGFC,HP_0001392,Abnormality of the liver,phenotype,False,0.03802784199546485,0.0,0.0,0.0,0.0,0.0,0.0,0.03802784199546485,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.03802784199546485
