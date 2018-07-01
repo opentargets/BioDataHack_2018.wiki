@@ -8,7 +8,6 @@ This file is a dump of the Open Targets database summarising all the gene-diseas
 | Column name         | Description |
 | --------------------|-------------|
 | target_indication   | target-disease pair |
-| entrez_id           | Entrez gene identifier |
 | ensembl_gene_id     | Ensembl gene identifier |
 | symbol              | gene symbol |
 | disease_id          | disease identifier |
