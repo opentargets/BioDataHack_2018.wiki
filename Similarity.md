@@ -1,6 +1,6 @@
 ## Index of files
 
-* Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
+* Open Targets similar diseases (based on targets in common) [relation-shared-target.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.json.gz) [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-target.tsv.gz)
 * Open Targets similar targets (based on diseases in common)
 
 
@@ -10,7 +10,7 @@ Filename: json format [relation-shared-target.json.gz](https://storage.googleapi
 
 Number of records: **557,122**
 
-Filename: tsv format [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz)
+Filename: tsv format [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-target.tsv.gz)
 
 Number of rows x columns: **557,122 rows x 10 columns**
 
@@ -101,7 +101,7 @@ The data in [relation-shared-target.json.gz](https://storage.googleapis.com/open
 }
 ```
 
-The data in [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-target.tsv.gz) contains the following columns: 
+The data in [relation-shared-target.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-target.tsv.gz) contains the following columns: 
 
 ```
 "id", "object.id", "object.label", "object.links.targets_count", "subject.id", "subject.label", "subject.links.targets_count", "scores.overlap", "shared_targets", "counts.shared_count", "counts.union_count"
