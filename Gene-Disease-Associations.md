@@ -3,7 +3,8 @@
 
 Number of rows x columns: **2,405,594 rows x 33 columns**
 
-This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining) and per source of evidence ()
+This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining) and per source of evidence (Expression Atlas,uniprot,gwas catalog,PheWAS 
+ Catalog,eva,Uniprot literature,Genomics England, gene2phenotype, Reactome,SlapEnrich,PROGENy, Phenodigm, cancer gene census, EVA somatic, UniProt Somatic, Intogen, ChEMBL, Europe PMC)
 
 | Column name         | Description |
 | --------------------|-------------|
