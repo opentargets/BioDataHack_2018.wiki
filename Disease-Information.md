@@ -4,6 +4,8 @@
 
 * Disease tissue location (EFO to Uberon): [disease_uberon_location.csv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/disease_uberon_location.csv)
 
+* EFO to MeSH and UMLS mappings: [UMLS_MeSH_disease_mappings.tsv](https://storage.googleapis.com/open-targets-biodatahack2018/version1/UMLS_MeSH_disease_mappings.tsv)
+
 ## Disease information (EFO)
 
 Open Targets represent rare and common diseases, phenotypes, measurements using the Experimental Factor Ontology (EFO).
@@ -39,3 +41,17 @@ corresponds to
 * Juvenile Polyp (EFO_1000310) located in the intestine
 
 You can use the anatomical location feature in your drug repurposing prediction method. 
+
+## EFO to MeSH and UMLS mappings
+
+source_id       destination     dest_id dest_label      path
+EFO_1001268     MeSH    MeSH:D001019    Aortic Rupture  EFO:1001268 (Aortic Rupture) -> MeSH:D001019 (Aortic Rupture)
+
+| Column name         | Description |
+| --------------------|-------------|
+| source_id | EFO disease identifier, e.g. EFO_1001268 |
+| destination | targeted thesaurus e.g. MeSH |
+| dest_id | identifier in the targeted thesaurus, e.g. MeSH:D001019 |
+| dest_label | label in the targeted thesaurus, e.g. Aortic Rupture |
+| path | transitive closure from EFO to targeted thesaurus, e.g. EFO:1001268 (Aortic Rupture) -> MeSH:D001019 (Aortic Rupture) |
+
