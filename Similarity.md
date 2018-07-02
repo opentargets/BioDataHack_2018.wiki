@@ -123,16 +123,16 @@ Files in json format:
 * [relation-shared-disease-7.json.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-7.json.gz)
 
 Files in tsv format:
-* [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.tsv.gz)
-* [relation-shared-disease-1.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-1.tsv.gz)
-* [relation-shared-disease-2.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-2.tsv.gz)
-* [relation-shared-disease-3.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-3.tsv.gz)
-* [relation-shared-disease-4.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-4.tsv.gz)
-* [relation-shared-disease-5.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-5.tsv.gz)
-* [relation-shared-disease-6.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-6.tsv.gz)
-* [relation-shared-disease-7.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-7.tsv.gz)
+* [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-0.tsv.gz)
+* [relation-shared-disease-1.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-1.tsv.gz)
+* [relation-shared-disease-2.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-2.tsv.gz)
+* [relation-shared-disease-3.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-3.tsv.gz)
+* [relation-shared-disease-4.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-4.tsv.gz)
+* [relation-shared-disease-5.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-5.tsv.gz)
+* [relation-shared-disease-6.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-6.tsv.gz)
+* [relation-shared-disease-7.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-7.tsv.gz)
 
-The data in [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/relation-shared-disease-0.tsv.gz) contains the following columns: 
+The data in [relation-shared-disease-0.tsv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version2/relation-shared-disease-0.tsv.gz) contains the following columns: 
 
 ```
 "id", "object.id", "object.label", "object.links.diseases_count", "subject.id", "subject.label", "subject.links.diseases_count", "scores.overlap", "shared_diseases", "counts.shared_count", "counts.union_count"
